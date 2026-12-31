@@ -3,6 +3,9 @@
         "phpmd/phpmd": "^2.15"
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.3"
+        }
     }
 }
