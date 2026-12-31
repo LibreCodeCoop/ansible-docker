@@ -3,6 +3,9 @@
         "squizlabs/php_codesniffer": "^3.0"
     },
     "config": {
-        "sort-packages": true
+        "sort-packages": true,
+        "platform": {
+            "php": "8.3"
+        }
     }
 }
