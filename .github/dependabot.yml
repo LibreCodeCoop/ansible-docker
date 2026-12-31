@@ -1,0 +1,26 @@
+# SPDX-FileCopyrightText: 2026 LibreCode Coop and contributors
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+version: 2
+
+multi-ecosystem-groups:
+  all-dependencies:
+    schedule:
+      interval: daily
+
+updates:
+  - package-ecosystem: composer
+    directories:
+      - /
+      - /vendor-bin/phpcs
+      - /vendor-bin/phpmd
+      - /vendor-bin/phpstan
+      - /vendor-bin/phpunit
+      - /vendor-bin/psalm
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+
+  - package-ecosystem: github-actions
+    directory: /
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
