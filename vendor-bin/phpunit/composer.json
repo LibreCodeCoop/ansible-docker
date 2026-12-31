@@ -2,8 +2,8 @@
     "require-dev": {
         "amphp/websocket-client": "^2.0",
         "danog/php-rtc-webrtc": "^2.0",
-        "phpunit/phpunit": "^12.0",
-        "symfony/process": "^7.4"
+        "phpunit/phpunit": "^13.5",
+        "symfony/process": "^8.2"
     },
     "config": {
         "sort-packages": true
