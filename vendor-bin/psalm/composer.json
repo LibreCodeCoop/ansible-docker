@@ -5,7 +5,7 @@
     "config": {
         "sort-packages": true,
         "platform": {
-            "php": "8.3"
+            "php": "8.3.16"
         }
     }
 }
